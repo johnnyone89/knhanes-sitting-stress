@@ -1,0 +1,4 @@
+Probability_Anchors_R.csv: 8 rows. Largest absolute difference 3.979e-13.
+Figure1_curve_values.csv: 90 rows. Largest absolute difference 7.091e-12.
+All_Contrasts_R.csv: 9 rows. Largest absolute difference 2.105e-13.
+PASS. All reported domains, contrasts and archive checks completed.
